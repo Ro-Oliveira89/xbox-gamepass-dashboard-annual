@@ -69,5 +69,19 @@ Período analisado: 01/01/2024 a 31/12/2024
 - Segmentações
 - Power Query (opcional)
 
+## 📷 Preview do Dashboard
+
+### Visão Geral
+<img width="875" height="529" alt="dashboard_overview" src="https://github.com/user-attachments/assets/0beae889-e53e-4c52-8734-531473cf070f" />
+
+
+### Análise Detalhada
+<img width="720" height="280" alt="dashboard_analysis" src="https://github.com/user-attachments/assets/2cb9136c-e118-4009-baf2-14730eb98a46" />
+
+
+### Filtros e Interatividade
+<img width="133" height="129" alt="dashboard_filters" src="https://github.com/user-attachments/assets/1916697a-a84e-460d-a075-772d7aadfca3" />
+
+
 👨‍💻 Autor
 Rodrigo — Projeto desenvolvido para fins de estudo e demonstração de habilidades em análise de dados e visualização.
